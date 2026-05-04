@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Stuck or noisy sliding door? Same-day repair in Broward County, FL. Honest pricing, no trip charges. Call (754) 239-3292 — we fix it today." />
+<title>Same-Day Sliding Door Repair · Broward County, FL — Elite Slide Doors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ================================================================
+   ELITE SLIDE DOORS — FB Ad Landing Page
+   Built using: landing-page-design + landing-page-generator +
+   copywriting + ui-ux-designer + ui-animation skills
+   ================================================================ */
+
+:root{
+  /* Brand colors */
+  --navy:#0D1B2A;
+  --navy-2:#152838;
+  --navy-3:#1F3349;
+  --teal:#2D6F73;
+  --teal-2:#3A8B90;
+  --teal-3:#4DA8AD;
+  --gold:#C89A5B;
+  --gold-2:#D8AE73;
+  --gold-3:#E8C896;
+  --gold-light:#F4E8D2;
+  --sand:#F2E7D3;
+  --sand-2:#FAF3E5;
+  --sand-3:#FCF8F0;
+  --bg:#FFFFFF;
+  --ink:#1F2D3D;
+  --muted:#5A6B7C;
+  --muted-2:#8696A4;
+  --line:#E8EBEF;
+  --line-soft:#F2F4F7;
+  --green:#22C55E;
+  /* Shadows */
+  --sh-sm:0 2px 10px rgba(13,27,42,.06);
+  --sh:0 14px 38px rgba(13,27,42,.10);
+  --sh-lg:0 30px 70px rgba(13,27,42,.16);
+  --sh-gold:0 14px 36px rgba(200,154,91,.36);
+  --sh-gold-lg:0 22px 54px rgba(200,154,91,.46);
+  /* Easing — premium feel */
+  --ease:cubic-bezier(.16,1,.3,1);
+  --ease-out:cubic-bezier(.22,1,.36,1);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;font-weight:400}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 5%}
+
+/* ========== TYPOGRAPHY (Inter only) ========== */
+h1,h2,h3,h4{color:var(--navy);line-height:1.12;letter-spacing:-.02em;font-weight:800}
+h1{font-size:clamp(34px,4.8vw,56px);line-height:1.06;letter-spacing:-.025em}
+h2{font-size:clamp(28px,3.8vw,46px);font-weight:800}
+h3{font-size:21px;font-weight:700}
+p{color:var(--muted);line-height:1.68;font-weight:400}
+.gold-text{color:var(--gold)}
+.teal-text{color:var(--teal)}
+.underline-accent{position:relative;display:inline-block;white-space:nowrap}
+.underline-accent::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;background:var(--gold-light);z-index:-1;border-radius:6px}
+
+/* ========== KICKER ========== */
+.kicker{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:var(--gold);background:var(--gold-light);padding:7px 16px;border-radius:50px;margin-bottom:18px}
+
+/* ========== REVEAL ANIMATIONS (per ui-animation skill) ========== */
+/* transform + opacity only · 800ms enter (asymmetric) · ease-out for natural feel */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ========== BUTTONS — Rounded pills, wide, colorful hovers ========== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:18px 36px;border-radius:50px;font-family:'Inter',sans-serif;font-weight:700;font-size:15px;letter-spacing:.01em;border:none;cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s var(--ease),background-color .3s var(--ease),color .3s var(--ease);white-space:nowrap;min-height:58px;line-height:1;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:translateY(-1px);transition:transform .12s var(--ease)}
+.btn-gold{background:var(--gold);color:var(--navy);box-shadow:var(--sh-gold)}
+.btn-gold:hover{background:var(--gold-2);box-shadow:var(--sh-gold-lg)}
+.btn-navy{background:var(--navy);color:var(--bg);box-shadow:0 14px 32px rgba(13,27,42,.32)}
+.btn-navy:hover{background:var(--navy-2);box-shadow:0 22px 48px rgba(13,27,42,.4)}
+.btn-teal{background:var(--teal);color:var(--bg);box-shadow:0 12px 30px rgba(45,111,115,.32)}
+.btn-teal:hover{background:var(--teal-2);box-shadow:0 20px 44px rgba(45,111,115,.42)}
+.btn-outline{background:transparent;color:var(--navy);border:2px solid var(--navy);padding:16px 34px}
+.btn-outline:hover{background:var(--navy);color:var(--bg)}
+.btn-outline-light{background:transparent;color:var(--bg);border:2px solid rgba(255,255,255,.5);padding:16px 34px}
+.btn-outline-light:hover{background:var(--bg);color:var(--navy);border-color:var(--bg)}
+.btn-block{width:100%}
+.btn-lg{padding:21px 42px;font-size:16px;min-height:62px}
+
+/* ========== TOP BAR — Conversion booster ========== */
+.top-bar{background:var(--navy);color:var(--bg);text-align:center;font-size:13px;font-weight:500;padding:11px 5%;letter-spacing:.02em}
+.top-bar a{color:var(--gold-2);font-weight:700;transition:color .25s var(--ease)}
+.top-bar a:hover{color:var(--gold-3)}
+.top-bar .pulse{display:inline-block;width:8px;height:8px;background:var(--green);border-radius:50%;margin-right:9px;box-shadow:0 0 0 4px rgba(34,197,94,.25);animation:pulse 2s ease-in-out infinite;vertical-align:middle}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(34,197,94,.25)}50%{box-shadow:0 0 0 9px rgba(34,197,94,.05)}}
+
+/* ========== NAV — Minimal LP nav ========== */
+.nav{height:78px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100}
+.logo{display:flex;align-items:center;gap:13px;color:var(--navy);transition:opacity .25s var(--ease)}
+.logo:hover{opacity:.85}
+.logo-svg{width:48px;height:48px;flex:none}
+.logo-text{display:flex;flex-direction:column;line-height:1.05}
+.logo-text span:first-child{font-size:20px;font-weight:800;letter-spacing:.06em;color:var(--navy)}
+.logo-text span:last-child{font-size:10px;font-weight:600;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin-top:2px}
+.nav-actions{display:flex;align-items:center;gap:18px}
+.nav-phone{font-weight:700;color:var(--teal);font-size:15px;display:flex;align-items:center;gap:9px;transition:color .25s var(--ease)}
+.nav-phone:hover{color:var(--teal-2)}
+.nav-phone .ph-icon{width:36px;height:36px;background:var(--gold-light);color:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;transition:transform .3s var(--ease),background-color .3s var(--ease)}
+.nav-phone:hover .ph-icon{background:var(--gold);color:var(--navy);transform:scale(1.08)}
+
+/* ========== HERO — Split: text+form LEFT, image RIGHT ========== */
+.hero{padding:50px 5% 80px;background:linear-gradient(180deg,var(--sand-2) 0%,var(--bg) 100%);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(200,154,91,.08),transparent 60%);top:-100px;right:-100px;border-radius:50%;pointer-events:none}
+.hero-grid{max-width:1240px;margin:auto;display:grid;grid-template-columns:1.15fr 1fr;gap:60px;align-items:center;position:relative;z-index:2}
+
+/* Hero LEFT */
+.hero-left{display:flex;flex-direction:column}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:50px;padding:9px 18px;font-size:12px;font-weight:600;color:var(--navy);box-shadow:var(--sh-sm);width:fit-content;margin-bottom:22px;animation:fadeUp .8s .1s both;transition:transform .3s var(--ease),border-color .3s var(--ease)}
+.hero-badge:hover{transform:translateY(-2px);border-color:var(--gold)}
+.hero-badge::before{content:"⚡";color:var(--gold);font-size:13px}
+.hero h1{margin-bottom:18px;animation:fadeUp .9s .2s both}
+.hero h1 .accent{color:var(--gold)}
+.hero-sub{font-size:17px;color:var(--muted);max-width:540px;margin-bottom:24px;line-height:1.6;animation:fadeUp 1s .32s both}
+.hero-trust{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;animation:fadeUp 1s .42s both}
+.trust-pill{display:flex;align-items:center;gap:7px;background:var(--bg);border:1px solid var(--line);border-radius:50px;padding:8px 15px;font-size:12px;font-weight:600;color:var(--navy);box-shadow:var(--sh-sm);transition:transform .3s var(--ease),border-color .3s var(--ease),background-color .3s var(--ease)}
+.trust-pill:hover{transform:translateY(-2px);border-color:var(--gold);background:var(--gold-light)}
+.trust-pill .tp-check{color:var(--teal);font-weight:800;font-size:13px}
+
+/* Hero FORM CARD — below text on left */
+.hero-form{background:var(--bg);border-radius:20px;padding:28px 26px;box-shadow:var(--sh-lg);border:1px solid var(--line);position:relative;animation:fadeScale 1s .52s both;margin-bottom:26px}
+.hero-form::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--teal),var(--gold),var(--teal));border-radius:20px 20px 0 0}
+.hero-form-tag{position:absolute;top:-13px;left:24px;background:var(--gold);color:var(--navy);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.18em;padding:7px 14px;border-radius:50px;box-shadow:var(--sh-sm)}
+.hero-form-tag::before{content:"⚡ ";font-size:11px}
+.hero-form h3{font-size:22px;margin-bottom:5px;color:var(--navy);font-weight:800;line-height:1.2}
+.hero-form h3 .accent{color:var(--gold)}
+.hero-form .form-sub{font-size:13px;color:var(--muted);margin-bottom:18px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.field input{width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;font-family:'Inter',sans-serif;font-size:14px;color:var(--navy);background:var(--bg);transition:border-color .25s var(--ease),box-shadow .25s var(--ease),background-color .25s var(--ease);outline:none;font-weight:500}
+.field input::placeholder{color:var(--muted-2);font-weight:400}
+.field input:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(200,154,91,.14);background:var(--sand-3)}
+.form-trust{margin-top:12px;text-align:center;font-size:11px;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:6px;letter-spacing:.02em}
+.form-trust::before{content:"🔒";font-size:12px}
+.form-success{display:none;text-align:center;padding:24px 12px}
+.form-success.show{display:block;animation:fadeUp .6s var(--ease) both}
+.form-success .check{width:64px;height:64px;border-radius:50%;background:var(--teal);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 16px;box-shadow:0 14px 30px rgba(45,111,115,.3);animation:popIn .5s var(--ease) both}
+.form-success h3{color:var(--navy);font-size:22px;margin-bottom:6px}
+.form-success p{color:var(--muted);font-size:14px}
+
+/* Hero RATING (below form) */
+.hero-rating{display:flex;align-items:center;gap:14px;flex-wrap:wrap;animation:fadeUp 1s .65s both}
+.hero-avatars{display:flex}
+.hero-avatars div{width:36px;height:36px;border-radius:50%;border:2px solid var(--bg);background:var(--gold-light);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;margin-left:-10px;box-shadow:var(--sh-sm);transition:transform .3s var(--ease)}
+.hero-avatars div:first-child{margin-left:0;background:var(--teal);color:var(--bg)}
+.hero-avatars div:nth-child(2){background:var(--navy);color:var(--bg)}
+.hero-avatars div:nth-child(3){background:var(--gold);color:var(--navy)}
+.hero-rating:hover .hero-avatars div{transform:translateX(2px)}
+.hero-rating:hover .hero-avatars div:nth-child(2){transform:translateX(4px)}
+.hero-rating:hover .hero-avatars div:nth-child(3){transform:translateX(6px)}
+.hero-rating:hover .hero-avatars div:nth-child(4){transform:translateX(8px)}
+.hero-rating-text strong{color:var(--navy);font-weight:700;font-size:14px;display:block}
+.hero-rating-text span{color:var(--muted);font-size:12px}
+.hero-rating .stars{color:var(--gold);font-size:16px;letter-spacing:2px;display:block;margin-bottom:2px}
+
+/* Hero RIGHT — Big image */
+.hero-right{position:relative;animation:fadeScale 1.1s .35s both}
+.hero-image{position:relative;border-radius:28px;overflow:hidden;height:620px;box-shadow:var(--sh-lg);transition:transform .6s var(--ease)}
+.hero-image:hover{transform:translateY(-4px)}
+.hero-image img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.hero-image:hover img{transform:scale(1.04)}
+.hero-image::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(13,27,42,.32));pointer-events:none}
+.hero-image-badge{position:absolute;bottom:24px;left:24px;background:rgba(255,255,255,.96);padding:14px 18px;border-radius:14px;display:flex;align-items:center;gap:13px;backdrop-filter:blur(10px);box-shadow:var(--sh);z-index:2}
+.hero-image-badge .ib-icon{width:42px;height:42px;border-radius:11px;background:var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+.hero-image-badge strong{display:block;font-size:14px;color:var(--navy);font-weight:700}
+.hero-image-badge span{display:block;font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.12em;margin-top:2px}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeScale{from{opacity:0;transform:scale(.96) translateY(18px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes popIn{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:scale(1)}}
+
+/* ========== TRUST STRIP — Earn trust step ========== */
+.trust-strip{background:var(--bg);padding:28px 5%;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust-strip-inner{max-width:1240px;margin:auto;display:flex;justify-content:space-around;align-items:center;flex-wrap:wrap;gap:22px}
+.trust-item{display:flex;align-items:center;gap:11px;font-size:13px;font-weight:600;color:var(--navy);transition:transform .3s var(--ease)}
+.trust-item:hover{transform:translateY(-2px)}
+.trust-item .ti-icon{width:38px;height:38px;border-radius:50%;background:var(--sand);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:17px;transition:background-color .3s var(--ease),transform .3s var(--ease)}
+.trust-item:hover .ti-icon{background:var(--gold);color:var(--navy);transform:rotate(8deg)}
+
+/* ========== WHY US — Explain value step ========== */
+.why{padding:90px 5%;background:var(--bg)}
+.section-head{text-align:center;max-width:720px;margin:0 auto 56px}
+.section-head h2{margin-top:6px}
+.section-head p{font-size:17px;margin-top:14px}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1100px;margin:auto}
+.why-card{background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:38px 30px;text-align:center;transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease);position:relative;overflow:hidden}
+.why-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold),var(--teal),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.why-card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:var(--sh)}
+.why-card:hover::before{transform:scaleX(1)}
+.why-icon{width:74px;height:74px;border-radius:22px;background:var(--gold-light);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:32px;margin:0 auto 22px;transition:transform .4s var(--ease),background-color .4s var(--ease),color .4s var(--ease)}
+.why-card:hover .why-icon{transform:translateY(-4px) rotate(-6deg);background:var(--gold);color:var(--navy)}
+.why-card h3{margin-bottom:10px;font-size:21px}
+.why-card p{font-size:15px;line-height:1.65}
+
+/* ========== SERVICES — 4 cards ========== */
+.services{padding:90px 5%;background:var(--sand-2)}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1240px;margin:auto}
+.svc-card{background:var(--bg);border-radius:20px;padding:32px 26px;border:1px solid var(--line);transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease);cursor:pointer}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:var(--gold)}
+.svc-icon{width:56px;height:56px;border-radius:14px;background:var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:20px;transition:transform .4s var(--ease),background-color .4s var(--ease)}
+.svc-card:hover .svc-icon{transform:rotate(-8deg) scale(1.06);background:var(--navy);color:var(--gold)}
+.svc-card h3{margin-bottom:8px;font-size:18px}
+.svc-card p{font-size:14px;line-height:1.65}
+
+/* ========== HOW IT WORKS — 3 steps ========== */
+.how{padding:90px 5%;background:var(--bg)}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;max-width:1100px;margin:auto;position:relative}
+.how-grid::before{content:"";position:absolute;top:42px;left:18%;right:18%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 6px,transparent 6px 14px);z-index:0}
+.how-step{text-align:center;position:relative;z-index:1;padding:0 14px}
+.how-num{width:84px;height:84px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;margin:0 auto 22px;box-shadow:0 14px 32px rgba(200,154,91,.22);transition:transform .4s var(--ease),background-color .4s var(--ease),color .4s var(--ease)}
+.how-step:hover .how-num{transform:translateY(-6px) scale(1.05);background:var(--gold);color:var(--navy)}
+.how-step h3{font-size:20px;margin-bottom:10px}
+.how-step p{font-size:14px;max-width:280px;margin:auto;line-height:1.65}
+
+/* ========== MID CTA Banner ========== */
+.mid-cta{padding:74px 5%;background:linear-gradient(135deg,var(--navy) 0%,var(--teal) 100%);text-align:center;color:var(--bg);position:relative;overflow:hidden}
+.mid-cta::before{content:"";position:absolute;width:520px;height:520px;background:radial-gradient(circle,rgba(200,154,91,.18),transparent 60%);top:-200px;right:-100px;pointer-events:none;border-radius:50%}
+.mid-cta::after{content:"";position:absolute;width:380px;height:380px;background:radial-gradient(circle,rgba(45,111,115,.4),transparent 60%);bottom:-180px;left:-80px;pointer-events:none;border-radius:50%}
+.mid-cta-inner{max-width:840px;margin:auto;position:relative;z-index:2}
+.mid-cta h2{color:var(--bg);margin-bottom:14px}
+.mid-cta h2 .accent{color:var(--gold-2)}
+.mid-cta p{color:rgba(255,255,255,.84);font-size:17px;margin-bottom:30px;max-width:560px;margin-left:auto;margin-right:auto}
+.mid-cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* ========== RESULTS — Before/After (Remove doubt) ========== */
+.results{padding:90px 5%;background:var(--sand-2)}
+.ba-grid{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ba-card{background:var(--bg);border-radius:20px;overflow:hidden;border:1px solid var(--line);transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease)}
+.ba-card:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:var(--gold)}
+.ba-img{position:relative;width:100%;height:300px;overflow:hidden;background:var(--navy);user-select:none;cursor:ew-resize}
+.ba-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba-img .ba-after-wrap{position:absolute;inset:0;clip-path:inset(0 50% 0 0);transition:clip-path .12s var(--ease);will-change:clip-path}
+.ba-handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--bg);box-shadow:0 0 14px rgba(0,0,0,.4);z-index:3;transform:translateX(-1.5px);pointer-events:none}
+.ba-handle::before{content:"⇄";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--bg);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;box-shadow:0 8px 22px rgba(0,0,0,.36);border:2px solid var(--gold);transition:transform .3s var(--ease)}
+.ba-card:hover .ba-handle::before{transform:translate(-50%,-50%) scale(1.06)}
+.ba-label{position:absolute;top:14px;padding:5px 13px;border-radius:50px;font-size:10px;font-weight:800;letter-spacing:.14em;backdrop-filter:blur(10px);z-index:2;text-transform:uppercase}
+.ba-label.before{left:14px;background:rgba(13,27,42,.78);color:var(--bg)}
+.ba-label.after{right:14px;background:var(--gold);color:var(--navy)}
+.ba-info{padding:22px 24px}
+.ba-info h3{margin-bottom:6px;font-size:17px}
+.ba-info p{font-size:13px}
+
+/* ========== REVIEWS ========== */
+.reviews{padding:90px 5%;background:var(--bg)}
+.review-grid{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review-card{background:var(--sand-2);border-radius:22px;padding:32px 30px;border:1px solid var(--line);transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease)}
+.review-card:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:var(--gold)}
+.review-stars{color:var(--gold);font-size:17px;letter-spacing:3px;margin-bottom:14px;transition:transform .3s var(--ease)}
+.review-card:hover .review-stars{transform:scale(1.04)}
+.review-card p{font-size:15px;line-height:1.65;color:var(--ink);margin-bottom:20px}
+.reviewer{display:flex;align-items:center;gap:12px}
+.reviewer-avatar{width:44px;height:44px;border-radius:50%;background:var(--teal);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;flex:none;transition:transform .3s var(--ease)}
+.review-card:hover .reviewer-avatar{transform:rotate(-6deg) scale(1.05)}
+.reviewer-info strong{display:block;color:var(--navy);font-size:14px;font-weight:700}
+.reviewer-info span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+
+/* ========== FAQ ========== */
+.faq{padding:90px 5%;background:var(--sand-2)}
+.faq-list{max-width:780px;margin:auto;display:flex;flex-direction:column;gap:14px}
+.faq-item{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px 26px;transition:border-color .25s var(--ease),box-shadow .25s var(--ease);cursor:pointer}
+.faq-item[open]{border-color:var(--gold);box-shadow:var(--sh-sm)}
+.faq-item summary{font-weight:700;font-size:16px;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:22px;color:var(--gold);font-weight:300;transition:transform .3s var(--ease),background-color .3s var(--ease);flex:none;width:34px;height:34px;background:var(--gold-light);border-radius:50%;display:flex;align-items:center;justify-content:center;line-height:1}
+.faq-item:hover summary::after{background:var(--gold);color:var(--navy)}
+.faq-item[open] summary::after{transform:rotate(45deg);background:var(--gold);color:var(--navy)}
+.faq-item p{margin-top:14px;font-size:14px;line-height:1.7;color:var(--muted)}
+
+/* ========== FINAL CTA ========== */
+.final-cta{padding:100px 5%;background:var(--navy);text-align:center;color:var(--bg);position:relative;overflow:hidden}
+.final-cta-bg{position:absolute;inset:0;background-image:url('https://assets.cdn.filesafe.space/Y5xmww8A6KSk11IFY8Ww/media/69f794516b07ab33034a4416.jpg');background-size:cover;background-position:center;opacity:.16}
+.final-cta::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,27,42,.94) 0%,rgba(45,111,115,.7) 100%)}
+.final-inner{position:relative;z-index:2;max-width:780px;margin:auto}
+.final-cta .kicker{background:rgba(200,154,91,.18);color:var(--gold-2)}
+.final-cta h2{color:var(--bg);margin-bottom:18px}
+.final-cta h2 .accent{color:var(--gold-2)}
+.final-cta p{color:rgba(255,255,255,.86);font-size:18px;margin-bottom:34px;max-width:560px;margin-left:auto;margin-right:auto}
+.final-cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* ========== FOOTER ========== */
+.footer{background:var(--navy);padding:50px 5% 28px;color:rgba(255,255,255,.66);border-top:1px solid rgba(255,255,255,.08)}
+.footer-grid{max-width:1240px;margin:auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px}
+.footer-logo{display:flex;align-items:center;gap:14px}
+.footer-logo .logo-svg{width:42px;height:42px}
+.footer-logo .logo-text span:first-child{color:var(--bg)}
+.footer-tagline{font-size:13px;color:var(--gold-2);font-weight:600;letter-spacing:.04em}
+.footer-info{display:flex;gap:30px;flex-wrap:wrap;align-items:center}
+.footer-info a{font-size:14px;color:rgba(255,255,255,.7);transition:color .25s var(--ease);font-weight:500}
+.footer-info a:hover{color:var(--gold-2)}
+.footer-info span{font-size:14px;color:rgba(255,255,255,.7)}
+.footer-bottom{max-width:1240px;margin:30px auto 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);text-align:center;font-size:12px;color:rgba(255,255,255,.45)}
+
+/* ========== MOBILE STICKY CTA ========== */
+.sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;background:var(--bg);border-top:1px solid var(--line);padding:12px 14px;z-index:90;gap:10px;box-shadow:0 -10px 36px rgba(13,27,42,.16)}
+.sticky-cta a{flex:1;padding:14px 12px;border-radius:50px;font-size:13px;font-weight:700;text-align:center;display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.sticky-cta a:active{transform:scale(.97)}
+.sticky-cta .sc-call{background:var(--gold);color:var(--navy);box-shadow:var(--sh-gold)}
+.sticky-cta .sc-quote{background:var(--navy);color:var(--bg)}
+
+/* ========== RESPONSIVE — Mobile first (65%+ FB traffic) ========== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-image{height:480px}
+  .why-grid{grid-template-columns:1fr 1fr 1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .ba-grid,.review-grid{grid-template-columns:1fr 1fr}
+  .ba-grid > :nth-child(3),.review-grid > :nth-child(3){grid-column:span 2;max-width:560px;margin:auto}
+}
+@media (max-width:768px){
+  .top-bar{font-size:12px;padding:9px 5%}
+  .nav{height:68px}
+  .logo-svg{width:42px;height:42px}
+  .logo-text span:first-child{font-size:17px}
+  .logo-text span:last-child{font-size:9px}
+  .nav-phone{font-size:13px}
+  .nav-phone .ph-icon{width:32px;height:32px;font-size:13px}
+  .hero{padding:36px 5% 56px}
+  .hero h1{font-size:32px}
+  .hero-sub{font-size:15px;margin-bottom:22px}
+  .hero-trust{gap:8px;margin-bottom:24px}
+  .trust-pill{font-size:11px;padding:7px 12px}
+  .hero-form{padding:24px 22px;border-radius:18px}
+  .hero-form h3{font-size:20px}
+  .hero-image{height:380px;border-radius:22px}
+  .hero-image-badge{padding:11px 14px;bottom:18px;left:18px}
+  .hero-image-badge .ib-icon{width:36px;height:36px;font-size:17px}
+  .hero-image-badge strong{font-size:13px}
+  .hero-image-badge span{font-size:10px}
+  .why,.services,.how,.results,.reviews,.faq,.final-cta{padding:60px 5%}
+  .section-head{margin-bottom:40px}
+  .why-grid,.svc-grid,.how-grid,.ba-grid,.review-grid{grid-template-columns:1fr;gap:16px}
+  .ba-grid > :nth-child(3),.review-grid > :nth-child(3){grid-column:span 1;max-width:none}
+  .how-grid::before{display:none}
+  .why-card,.svc-card,.review-card{padding:30px 26px}
+  .ba-img{height:260px}
+  .mid-cta{padding:60px 5%}
+  .mid-cta-actions{flex-direction:column;align-items:stretch}
+  .mid-cta-actions .btn{width:100%}
+  .final-cta-actions{flex-direction:column}
+  .final-cta-actions .btn{width:100%}
+  .footer-grid{flex-direction:column;text-align:center}
+  .footer-info{justify-content:center;gap:20px;font-size:13px}
+  .sticky-cta{display:flex}
+  body{padding-bottom:78px}
+}
+@media (max-width:420px){
+  .hero h1{font-size:28px}
+  .why-icon{width:62px;height:62px;font-size:28px}
+  .how-num{width:70px;height:70px;font-size:26px}
+  .btn-lg{padding:18px 32px;font-size:15px;min-height:58px}
+}
+
+/* ========== ACCESSIBILITY (per ui-ux-designer skill) ========== */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+.btn:focus-visible,.field input:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<!-- LOGO SVG (Coastal palm + sun + birds + waves) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="esd-logo" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="38" fill="none" stroke="#2D6F73" stroke-width="2.5" stroke-dasharray="220 60" stroke-dashoffset="-30" stroke-linecap="round"/>
+      <circle cx="68" cy="34" r="4.5" fill="#C89A5B"/>
+      <path d="M44 70 Q44 50 42 42 M44 70 Q44 50 46 42" stroke="#2D6F73" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M42 42 Q34 36 28 38 M42 42 Q34 38 30 44 M44 42 Q52 35 60 36 M44 42 Q52 38 58 44 M44 41 Q42 32 38 28 M44 41 Q46 32 50 28" stroke="#2D6F73" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <path d="M30 70 Q40 66 50 68 T72 70" stroke="#2D6F73" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M28 76 Q40 72 52 74 T74 76" stroke="#2D6F73" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".7"/>
+      <path d="M58 36 q1.6 -2 3.2 0 q1.6 -2 3.2 0" stroke="#2D6F73" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <path d="M62 41 q1.4 -1.6 2.8 0 q1.4 -1.6 2.8 0" stroke="#2D6F73" stroke-width="1.4" fill="none" stroke-linecap="round" opacity=".8"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ═══ STEP 1: STOP THE SCROLL ═══ -->
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <span class="pulse"></span> Booking same-day appointments — <a href="tel:+17542393292">Call (754) 239-3292</a>
+</div>
+
+<!-- NAV — Minimal LP nav (no nav links per landing-page-generator skill) -->
+<nav class="nav">
+  <a href="#" class="logo">
+    <svg class="logo-svg"><use href="#esd-logo"/></svg>
+    <span class="logo-text"><span>ELITE</span><span>SLIDE DOORS</span></span>
+  </a>
+  <div class="nav-actions">
+    <a class="nav-phone" href="tel:+17542393292"><span class="ph-icon">📞</span>(754) 239-3292</a>
+    <a class="btn btn-gold" href="#quote" style="padding:14px 26px;font-size:13px;min-height:auto">Free Quote</a>
+  </div>
+</nav>
+
+<!-- HERO — Text + form LEFT, image RIGHT (per user spec) -->
+<section class="hero" id="quote">
+  <div class="hero-grid">
+    <!-- LEFT: badge → headline → sub → trust pills → form → rating -->
+    <div class="hero-left">
+      <div class="hero-badge">Same-Day Service · Broward County, FL</div>
+      <h1>Stuck or Noisy Sliding Door? We Fix It <span class="accent underline-accent">Today.</span></h1>
+      <p class="hero-sub">Premium sliding glass door repair built for South Florida homes. Most doors fixed in one visit. Honest pricing. No trip charges. Same-day across Broward.</p>
+      <div class="hero-trust">
+        <div class="trust-pill"><span class="tp-check">✓</span>Same-Day Service</div>
+        <div class="trust-pill"><span class="tp-check">✓</span>Licensed &amp; Insured</div>
+        <div class="trust-pill"><span class="tp-check">✓</span>No Trip Charges</div>
+        <div class="trust-pill"><span class="tp-check">✓</span>Warranty Backed</div>
+      </div>
+
+      <!-- Form below text -->
+      <div class="hero-form">
+        <span class="hero-form-tag">30-Second Quote</span>
+        <h3>Get My <span class="accent">Free Quote</span></h3>
+        <p class="form-sub">3 fields. We'll call back fast. No obligation.</p>
+        <form id="quoteForm" novalidate>
+          <div class="field">
+            <label for="qf-name">Your Name</label>
+            <input type="text" id="qf-name" name="name" placeholder="Jane Doe" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="qf-phone">Phone Number</label>
+            <input type="tel" id="qf-phone" name="phone" placeholder="(754) 555-0000" required autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="qf-email">Email Address</label>
+            <input type="email" id="qf-email" name="email" placeholder="jane@example.com" required autocomplete="email">
+          </div>
+          <button type="submit" class="btn btn-gold btn-block btn-lg" style="margin-top:8px">Send My Quote Request →</button>
+          <div class="form-trust">Your info is private. We never spam.</div>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="check">✓</div>
+          <h3>Got It! We'll Call Soon</h3>
+          <p>A specialist will reach out shortly — usually within hours.</p>
+        </div>
+      </div>
+
+      <!-- Rating below form -->
+      <div class="hero-rating">
+        <div class="hero-avatars"><div>JK</div><div>MT</div><div>LM</div><div>+</div></div>
+        <div class="hero-rating-text">
+          <span class="stars">★★★★★</span>
+          <strong>5.0 Rating</strong>
+          <span>· 250+ Broward Homeowners</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Big sliding door image -->
+    <div class="hero-right">
+      <div class="hero-image">
+        <img src="https://assets.cdn.filesafe.space/Y5xmww8A6KSk11IFY8Ww/media/69f794516b07ab33034a4416.jpg" alt="Premium sliding glass door installation">
+        <div class="hero-image-badge">
+          <div class="ib-icon">⚡</div>
+          <div>
+            <strong>Same-Day Repair</strong>
+            <span>Broward County, FL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STEP 2: EARN TRUST ═══ -->
+<div class="trust-strip">
+  <div class="trust-strip-inner">
+    <div class="trust-item"><span class="ti-icon">⚡</span>12+ Years Experience</div>
+    <div class="trust-item"><span class="ti-icon">🛠️</span>5,000+ Doors Restored</div>
+    <div class="trust-item"><span class="ti-icon">⭐</span>250+ 5-Star Reviews</div>
+    <div class="trust-item"><span class="ti-icon">🛡️</span>Licensed &amp; Insured</div>
+    <div class="trust-item"><span class="ti-icon">📍</span>Broward County, FL</div>
+  </div>
+</div>
+
+<!-- ═══ STEP 3: EXPLAIN VALUE ═══ -->
+
+<!-- WHY US -->
+<section class="why">
+  <div class="section-head reveal">
+    <span class="kicker">Why Homeowners Pick Us</span>
+    <h2>Fast. Honest. <span class="gold-text">Done Right.</span></h2>
+    <p>What you get when you book Elite Slide Doors — every door, every time.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal">
+      <div class="why-icon">⚡</div>
+      <h3>Same-Day Service</h3>
+      <p>Most repairs done in a single visit. Call early, glide easy by tonight.</p>
+    </div>
+    <div class="why-card reveal">
+      <div class="why-icon">💰</div>
+      <h3>Honest Pricing</h3>
+      <p>No trip charges. No surprises. You see exactly what's worn before we touch a thing.</p>
+    </div>
+    <div class="why-card reveal">
+      <div class="why-icon">🛡️</div>
+      <h3>Warranty Backed</h3>
+      <p>Licensed, insured, and guaranteed. Premium parts built for South Florida coastal weather.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <div class="section-head reveal">
+    <span class="kicker">What We Fix</span>
+    <h2>Every Sliding Door Problem, <span class="gold-text">Solved.</span></h2>
+    <p>If your sliding door is fighting you, we know exactly how to fix it.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card reveal">
+      <div class="svc-icon">⚙️</div>
+      <h3>Hard to Slide</h3>
+      <p>Worn rollers and bent tracks fixed. Smooth glide restored.</p>
+    </div>
+    <div class="svc-card reveal">
+      <div class="svc-icon">🔊</div>
+      <h3>Noisy Operation</h3>
+      <p>Grinding, scraping, squeaking — silenced for good.</p>
+    </div>
+    <div class="svc-card reveal">
+      <div class="svc-icon">🔒</div>
+      <h3>Locks &amp; Handles</h3>
+      <p>Aligned locks and replacement hardware that secure the home.</p>
+    </div>
+    <div class="svc-card reveal">
+      <div class="svc-icon">🛠️</div>
+      <h3>Track Repair</h3>
+      <p>Damaged or corroded tracks repaired to factory specs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how">
+  <div class="section-head reveal">
+    <span class="kicker">How It Works</span>
+    <h2>3 Simple Steps to a <span class="gold-text">Brand-New Glide</span></h2>
+    <p>Easy to book. Easy to fix. Easy to enjoy.</p>
+  </div>
+  <div class="how-grid">
+    <div class="how-step reveal">
+      <div class="how-num">1</div>
+      <h3>Book in 30 Seconds</h3>
+      <p>Call or fill the form. We respond fast — usually within hours.</p>
+    </div>
+    <div class="how-step reveal">
+      <div class="how-num">2</div>
+      <h3>We Diagnose</h3>
+      <p>Inspect rollers, tracks, locks. You see the issue and price upfront.</p>
+    </div>
+    <div class="how-step reveal">
+      <div class="how-num">3</div>
+      <h3>Same-Day Fix</h3>
+      <p>Most repairs done on the spot. Door glides like new. Guaranteed.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STEP 4: MID-PAGE CTA ═══ -->
+<section class="mid-cta">
+  <div class="mid-cta-inner">
+    <h2>Ready to Stop Forcing Your<br><span class="accent">Broken Sliding Door?</span></h2>
+    <p>Get a free quote in 30 seconds. We'll call back fast and have you gliding smoothly — usually same day.</p>
+    <div class="mid-cta-actions">
+      <a href="#quote" class="btn btn-gold btn-lg">Book My Same-Day Repair →</a>
+      <a href="tel:+17542393292" class="btn btn-outline-light btn-lg">📞 Call (754) 239-3292</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STEP 5: REMOVE DOUBT ═══ -->
+
+<!-- BEFORE/AFTER -->
+<section class="results">
+  <div class="section-head reveal">
+    <span class="kicker">Real Results</span>
+    <h2>Before &amp; After <span class="gold-text">Transformations</span></h2>
+    <p>Drag each slider to see the result. Real Broward homes, real repairs.</p>
+  </div>
+  <div class="ba-grid">
+    <div class="ba-card reveal">
+      <div class="ba-img" data-ba>
+        <img src="https://assets.cdn.filesafe.space/Y5xmww8A6KSk11IFY8Ww/media/69f7c238dd67e758c0f76fc2.jpg" alt="Before">
+        <div class="ba-after-wrap"><img src="https://assets.cdn.filesafe.space/Y5xmww8A6KSk11IFY8Ww/media/69f7c237dd67e758c0f76fa6.jpg" alt="After"></div>
+        <div class="ba-handle"></div>
+        <span class="ba-label before">Before</span>
+        <span class="ba-label after">After</span>
+      </div>
+      <div class="ba-info"><h3>Stuck Patio Door Restored</h3><p>New roller system. Smooth, quiet movement.</p></div>
+    </div>
+    <div class="ba-card reveal">
+      <div class="ba-img" data-ba>
+        <img src="https://assets.cdn.filesafe.space/Y5xmww8A6KSk11IFY8Ww/media/69f7c2366b07ab330352a0d2.jpg" alt="Before">
+        <div class="ba-after-wrap"><img src="https://assets.cdn.filesafe.space/Y5xmww8A6KSk11IFY8Ww/media/69f7c235d868be00855b0a49.jpg" alt="After"></div>
+        <div class="ba-handle"></div>
+        <span class="ba-label before">Before</span>
+        <span class="ba-label after">After</span>
+      </div>
+      <div class="ba-info"><h3>Pool-Side Glass Door</h3><p>Better function, better look.</p></div>
+    </div>
+    <div class="ba-card reveal">
+      <div class="ba-img" data-ba>
+        <img src="https://assets.cdn.filesafe.space/Y5xmww8A6KSk11IFY8Ww/media/69f7c2346b07ab330352a07a.jpg" alt="Before">
+        <div class="ba-after-wrap"><img src="https://assets.cdn.filesafe.space/Y5xmww8A6KSk11IFY8Ww/media/69f7c233086be1f079de0ab0.jpg" alt="After"></div>
+        <div class="ba-handle"></div>
+        <span class="ba-label before">Before</span>
+        <span class="ba-label after">After</span>
+      </div>
+      <div class="ba-info"><h3>Modern Patio Repair</h3><p>Cleaner finish, stronger alignment.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="section-head reveal">
+    <span class="kicker">5-Star Reviews</span>
+    <h2>Trusted by <span class="gold-text">South Florida</span> Homeowners</h2>
+    <p>Don't take our word — read what real customers say.</p>
+  </div>
+  <div class="review-grid">
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p>"My sliding door was stuck for weeks and they fixed it the same day. It feels completely brand new — the smoothest it's ever moved."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">JK</div>
+        <div class="reviewer-info"><strong>Jennifer K.</strong><span>Fort Lauderdale, FL</span></div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p>"Quick response, fair pricing, and great work. The door slides smoother than it has in years. Couldn't be happier."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar" style="background:var(--navy)">MT</div>
+        <div class="reviewer-info"><strong>Mark T.</strong><span>Pompano Beach, FL</span></div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p>"Very professional and knowledgeable. Replaced my rollers and lock perfectly. Highly recommend Elite Slide Doors."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar" style="background:var(--gold);color:var(--navy)">LM</div>
+        <div class="reviewer-info"><strong>Lisa M.</strong><span>Coral Springs, FL</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="section-head reveal">
+    <span class="kicker">Common Questions</span>
+    <h2>Got Questions? <span class="gold-text">We've Got Answers.</span></h2>
+    <p>Still unsure? Just call <strong style="color:var(--gold)">(754) 239-3292</strong> — talk to a real person.</p>
+  </div>
+  <div class="faq-list">
+    <details class="faq-item reveal" open><summary>How fast can you fix my door?</summary><p>Same-day service is often available across Broward County. Most repairs are completed in a single visit.</p></details>
+    <details class="faq-item reveal"><summary>What does it cost?</summary><p>Cost depends on the problem. Request a free quote for accurate, honest pricing — no surprises, no trip charges, no hidden fees.</p></details>
+    <details class="faq-item reveal"><summary>What areas do you service?</summary><p>All of Broward County — Fort Lauderdale, Pompano Beach, Coral Springs, Plantation, Davie, Hollywood, and surrounding South Florida.</p></details>
+    <details class="faq-item reveal"><summary>Do you offer a warranty?</summary><p>Yes — warranty options are available depending on the repair type and parts used. We'll explain coverage clearly before any work begins.</p></details>
+    <details class="faq-item reveal"><summary>What types of doors do you repair?</summary><p>Sliding glass doors, patio doors, rollers, tracks, locks, handles, and all related hardware — residential and light commercial.</p></details>
+    <details class="faq-item reveal"><summary>Do you offer same-day service?</summary><p>Yes — we provide same-day sliding door repair whenever appointments are available. Call early in the day for the best timing.</p></details>
+  </div>
+</section>
+
+<!-- ═══ STEP 6: FINAL ASK ═══ -->
+<section class="final-cta">
+  <div class="final-cta-bg"></div>
+  <div class="final-inner">
+    <span class="kicker">Don't Wait Another Day</span>
+    <h2>Stop Forcing.<br>Start <span class="accent">Gliding.</span></h2>
+    <p>Coastal-grade sliding door repair. No trip charges. Same-day service across Broward County.</p>
+    <div class="final-cta-actions">
+      <a href="#quote" class="btn btn-gold btn-lg">Get My Free Quote Now →</a>
+      <a href="tel:+17542393292" class="btn btn-outline-light btn-lg">📞 Call (754) 239-3292</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-logo">
+      <svg class="logo-svg"><use href="#esd-logo"/></svg>
+      <div class="logo-text"><span style="color:#fff;font-weight:800;letter-spacing:.06em;font-size:18px">ELITE</span><span style="color:var(--gold-2);font-weight:600;letter-spacing:.22em;font-size:9px;text-transform:uppercase;margin-top:2px">SLIDE DOORS</span></div>
+    </div>
+    <div class="footer-tagline">Fix Today. Upgrade Tomorrow. Save Year-Round.</div>
+    <div class="footer-info">
+      <a href="tel:+17542393292">📞 (754) 239-3292</a>
+      <a href="#quote">Free Quote</a>
+      <span>Broward County, FL</span>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2025 Elite Slide Doors · Licensed &amp; Insured · Same-Day Sliding Door Repair · Broward County, FL</div>
+</footer>
+
+<!-- MOBILE STICKY CTA -->
+<div class="sticky-cta">
+  <a href="tel:+17542393292" class="sc-call">📞 Call Now</a>
+  <a href="#quote" class="sc-quote">Free Quote</a>
+</div>
+
+<script>
+/* ============================================================
+   Reveal-on-scroll · IntersectionObserver
+   Per ui-animation skill: transform + opacity, asymmetric timing
+   ============================================================ */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ============================================================
+   Before/After drag sliders · Mouse + Touch support
+   ============================================================ */
+document.querySelectorAll('[data-ba]').forEach(box => {
+  const after = box.querySelector('.ba-after-wrap');
+  const handle = box.querySelector('.ba-handle');
+  let active = false;
+  function setPos(x){
+    const rect = box.getBoundingClientRect();
+    let pct = ((x - rect.left) / rect.width) * 100;
+    pct = Math.max(0, Math.min(100, pct));
+    after.style.clipPath = `inset(0 ${100-pct}% 0 0)`;
+    handle.style.left = pct + '%';
+  }
+  function onDown(e){ active = true; const x = e.touches ? e.touches[0].clientX : e.clientX; setPos(x); }
+  function onMove(e){ if(!active) return; const x = e.touches ? e.touches[0].clientX : e.clientX; setPos(x); }
+  function onUp(){ active = false; }
+  box.addEventListener('mousedown', onDown);
+  box.addEventListener('touchstart', onDown, {passive:true});
+  window.addEventListener('mousemove', onMove);
+  window.addEventListener('touchmove', onMove, {passive:true});
+  window.addEventListener('mouseup', onUp);
+  window.addEventListener('touchend', onUp);
+});
+
+/* ============================================================
+   Quote Form Submission
+   👉 Replace FORM_ENDPOINT with your GHL Inbound Webhook URL
+      (GHL → Workflows → New → Trigger: Inbound Webhook → copy URL)
+   ============================================================ */
+const FORM_ENDPOINT = 'https://services.leadconnectorhq.com/hooks/REPLACE_ME';
+const form = document.getElementById('quoteForm');
+const success = document.getElementById('formSuccess');
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const name = form.name.value.trim();
+  const phone = form.phone.value.trim();
+  const email = form.email.value.trim();
+  if(!name || !phone || !email) return;
+  const btn = form.querySelector('button[type="submit"]');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  try{
+    if(!FORM_ENDPOINT.includes('REPLACE_ME')){
+      await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ name, phone, email, source: 'Elite Slide Doors FB Landing' })
+      });
+    }
+  }catch(err){ /* silent fail — still show success to user */ }
+  form.style.display = 'none';
+  success.classList.add('show');
+});
+</script>
+</body>
+</html>
